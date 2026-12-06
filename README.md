@@ -16,13 +16,18 @@ Serverhafen installiert Dedicated Server für **55 Spiele** per Klick, startet s
 
 ## Funktionen
 - **55 Spiele**: u. a. Valheim, Palworld, Enshrouded, Rust, ARK, DayZ, Minecraft, Satisfactory, V Rising, Hytale, FiveM, ETS2, Project Zomboid, Sons of the Forest
+- **Windows & Linux**: Installer für Windows, AppImage und .deb für Linux (38 Spiele mit nativem Linux-Server)
 - Download per **SteamCMD** (wird automatisch geladen), Minecraft direkt von Mojang, FiveM und Hytale über die offiziellen Downloads
 - Starten, Stoppen, Neustart, Update, „Prüfen & reparieren“
 - **Live-Konsole** mit Befehlseingabe, Crash-Logs werden gespeichert
-- **Internet-Freigabe per Schalter**: Ports per UPnP im Router + Windows-Firewall, beim Stoppen wieder zu
-- **Admin-Panel** für Rust und Minecraft: Spieler kicken, bannen, entbannen
+- **Internet-Freigabe per Schalter**: Ports per UPnP im Router + Firewall, beim Stoppen wieder zu
+- **Admins eintragen per Klick**: SteamID oder Steam-Profil-Link einfügen – für Rust, Valheim, Minecraft, ARK, V Rising und Sons of the Forest
+- **Spieler-Verwaltung** für Rust und Minecraft: kicken, bannen, entbannen, Nachrichten an alle
+- **Mods für Rust mit Oxide (uMod)**: Oxide per Klick installieren, Plugins von umod.org direkt suchen und hinzufügen
 - Backups (automatisch & manuell), Datei-Explorer mit Editor, Auto-Neustart nach Absturz
 - Eingebauter Updater, Deutsch & Englisch
+
+👉 **[Live-Demo ausprobieren](https://serverhafen.christopherteuchner.de/demo/)** – ohne Installation, mit Beispieldaten
 
 | Spielekatalog | Live-Konsole | Internet-Freigabe |
 |---|---|---|
@@ -62,7 +67,12 @@ Serverhafen ist kostenlos und ein Hobbyprojekt. Spielnamen und -bilder gehören 
 <a id="english"></a>
 ## English
 
-Serverhafen is a free game server manager for Windows and Linux. It installs dedicated servers for **55 games** with one click, starts them, backs up saves and can open them to the internet (UPnP + Windows Firewall). Everything runs locally, no account, no subscription.
+Serverhafen is a free game server manager for Windows and Linux. It installs dedicated servers for **55 games** with one click, starts them, backs up saves and can open them to the internet (UPnP + firewall). Everything runs locally, no account, no subscription.
+
+- Add admins by pasting a SteamID or Steam profile link (Rust, Valheim, Minecraft, ARK, V Rising, Sons of the Forest)
+- Player management for Rust and Minecraft (kick, ban, unban)
+- Rust mods with Oxide (uMod): one-click install, search and add plugins from umod.org
+- [Try the live demo](https://serverhafen.christopherteuchner.de/demo/) – no install needed
 
 - **Windows:** download `Serverhafen-Setup-x.y.z.exe` from [Releases](../../releases/latest) and run it. No admin rights needed.
 - **SmartScreen warning?** The installer isn't signed yet: "More info" → "Run anyway".
