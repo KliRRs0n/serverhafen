@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Kostenloser Game-Server-Manager für Windows – aus Leidenschaft, ohne Abo.</b><br>
+<p align="center"><b>Kostenloser Game-Server-Manager für Windows & Linux – aus Leidenschaft, ohne Abo.</b><br>
 <a href="../../releases/latest">⬇ Download</a> · <a href="https://serverhafen.christopherteuchner.de">Website</a> · <a href="https://serverhafen.christopherteuchner.de/changelog.php">Changelog</a> · <a href="#english">English</a></p>
 
 ---
@@ -29,9 +29,25 @@ Serverhafen installiert Dedicated Server für **55 Spiele** per Klick, startet s
 | ![](docs/screenshots/02-app-spielekatalog.png) | ![](docs/screenshots/04-app-live-konsole.png) | ![](docs/screenshots/05-app-internet-freigabe.png) |
 
 ## Installieren
+
+### Windows
 1. Unter [**Releases**](../../releases/latest) die Datei `Serverhafen-Setup-x.y.z.exe` laden
 2. Ausführen, Admin-Rechte sind nicht nötig
 3. **SmartScreen-Warnung?** Der Installer ist (noch) nicht signiert: „Weitere Informationen“ → „Trotzdem ausführen“
+
+### Linux
+**Ubuntu / Debian / Mint (.deb):**
+```bash
+sudo apt install ./serverhafen_x.y.z_amd64.deb
+```
+**Alle anderen Distributionen (AppImage):**
+```bash
+chmod +x Serverhafen-x.y.z-x86_64.AppImage
+./Serverhafen-x.y.z-x86_64.AppImage
+```
+SteamCMD braucht unter Linux 32-Bit-Bibliotheken: `sudo apt install lib32gcc-s1` (Debian/Ubuntu) bzw. `sudo dnf install glibc.i686 libstdc++.i686` (Fedora). Für Backups außerdem `zip` und `unzip`.
+
+38 der 55 Spiele haben einen Linux-Server. Spiele, die es nur für Windows gibt (z. B. Enshrouded, V Rising, ARK: Survival Ascended), sind unter Linux ausgegraut.
 
 Updates meldet Serverhafen selbst in der App.
 
@@ -46,10 +62,11 @@ Serverhafen ist kostenlos und ein Hobbyprojekt. Spielnamen und -bilder gehören 
 <a id="english"></a>
 ## English
 
-Serverhafen is a free game server manager for Windows. It installs dedicated servers for **55 games** with one click, starts them, backs up saves and can open them to the internet (UPnP + Windows Firewall). Everything runs locally, no account, no subscription.
+Serverhafen is a free game server manager for Windows and Linux. It installs dedicated servers for **55 games** with one click, starts them, backs up saves and can open them to the internet (UPnP + Windows Firewall). Everything runs locally, no account, no subscription.
 
-- **Install:** download `Serverhafen-Setup-x.y.z.exe` from [Releases](../../releases/latest) and run it. No admin rights needed.
+- **Windows:** download `Serverhafen-Setup-x.y.z.exe` from [Releases](../../releases/latest) and run it. No admin rights needed.
 - **SmartScreen warning?** The installer isn't signed yet: "More info" → "Run anyway".
+- **Linux:** `sudo apt install ./serverhafen_x.y.z_amd64.deb` or run the AppImage (`chmod +x` first). SteamCMD needs 32-bit libs (`sudo apt install lib32gcc-s1`). 38 of 55 games have a Linux server.
 - The app is available in German and English and updates itself.
 
 Bug reports and game requests: in the app, on the [website](https://serverhafen.christopherteuchner.de) or as an [issue](../../issues).
