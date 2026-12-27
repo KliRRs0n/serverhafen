@@ -6,7 +6,9 @@
 </p>
 
 <p align="center"><b>Kostenloser Game-Server-Manager für Windows & Linux – aus Leidenschaft, ohne Abo.</b><br>
-<a href="../../releases/latest">⬇ Download</a> · <a href="https://serverhafen.christopherteuchner.de">Website</a> · <a href="https://serverhafen.christopherteuchner.de/changelog.php">Changelog</a> · <a href="#english">English</a></p>
+<a href="../../releases/latest">⬇ Download</a> · <a href="https://serverhafen.christopherteuchner.de">Website</a> · <a href="https://serverhafen.christopherteuchner.de/changelog.php">Changelog</a> · <a href="https://discord.gg/RsMVS4utE">Discord</a> · <a href="https://steamcommunity.com/groups/serverhafen">Steam-Gruppe</a> · <a href="#english">English</a></p>
+
+<p align="center"><a href="https://discord.gg/RsMVS4utE"><img src="https://img.shields.io/badge/Discord-beitreten-5865F2?logo=discord&logoColor=white" alt="Discord beitreten"></a></p>
 
 ---
 
@@ -59,6 +61,9 @@ Updates meldet Serverhafen selbst in der App.
 ## Fehler & Wünsche
 Fehler melden oder Spiele wünschen geht direkt in der App, auf der [Website](https://serverhafen.christopherteuchner.de) oder hier als [Issue](../../issues).
 
+## Community
+Hilfe beim Einrichten, Spielwünsche, Neuigkeiten und Leute zum Zocken gibt es auf dem **[Serverhafen-Discord](https://discord.gg/RsMVS4utE)** und in der **[Steam-Gruppe](https://steamcommunity.com/groups/serverhafen)**.
+
 ## Hinweis
 Serverhafen ist kostenlos und ein Hobbyprojekt. Spielnamen und -bilder gehören ihren jeweiligen Rechteinhabern. Serverhafen steht in keiner Verbindung zu Valve oder den Spieleherstellern.
 
@@ -80,3 +85,5 @@ Serverhafen is a free game server manager for Windows and Linux. It installs ded
 - The app is available in German and English and updates itself.
 
 Bug reports and game requests: in the app, on the [website](https://serverhafen.christopherteuchner.de) or as an [issue](../../issues).
+
+Community: join the [Serverhafen Discord](https://discord.gg/RsMVS4utE) or the [Steam group](https://steamcommunity.com/groups/serverhafen).
